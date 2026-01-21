@@ -1,2 +1,3 @@
-export { ManageVirtualMeetings } from './ManageVirtualMeetings';
+import { ManageVirtualMeetings } from './ManageVirtualMeetings';
+export { ManageVirtualMeetings };
 export default ManageVirtualMeetings;

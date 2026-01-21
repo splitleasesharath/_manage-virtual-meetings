@@ -1,3 +1,4 @@
-export { ConfirmedMeetingsSection } from './ConfirmedMeetingsSection';
-export { ConfirmedMeetingCard } from './ConfirmedMeetingCard';
+import { ConfirmedMeetingsSection } from './ConfirmedMeetingsSection';
+import { ConfirmedMeetingCard } from './ConfirmedMeetingCard';
+export { ConfirmedMeetingsSection, ConfirmedMeetingCard };
 export default ConfirmedMeetingsSection;

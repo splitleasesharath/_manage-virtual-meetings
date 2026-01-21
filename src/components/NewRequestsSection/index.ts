@@ -1,3 +1,4 @@
-export { NewRequestsSection } from './NewRequestsSection';
-export { MeetingCard } from './MeetingCard';
+import { NewRequestsSection } from './NewRequestsSection';
+import { MeetingCard } from './MeetingCard';
+export { NewRequestsSection, MeetingCard };
 export default NewRequestsSection;

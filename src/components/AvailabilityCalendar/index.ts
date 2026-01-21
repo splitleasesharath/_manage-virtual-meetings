@@ -1,2 +1,3 @@
-export { AvailabilityCalendar } from './AvailabilityCalendar';
+import { AvailabilityCalendar } from './AvailabilityCalendar';
+export { AvailabilityCalendar };
 export default AvailabilityCalendar;
